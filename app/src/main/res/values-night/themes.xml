@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Keep a consistent light look for the presentation -->
+    <style name="Base.Theme.BookShelf" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/indigo_primary</item>
+        <item name="colorPrimaryDark">@color/indigo_primary_dark</item>
+        <item name="colorSecondary">@color/amber_accent</item>
+        <item name="colorAccent">@color/amber_accent</item>
+        <item name="colorSurface">@color/card_surface</item>
+        <item name="colorOnSurface">@color/indigo_deep</item>
+        <item name="colorOutline">@color/card_stroke</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
